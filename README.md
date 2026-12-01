@@ -167,4 +167,4 @@ Tool names follow one rule in both: letters, digits, `_` and `-`, at most 64 cha
 
 ## License
 
-Apache 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+MIT
